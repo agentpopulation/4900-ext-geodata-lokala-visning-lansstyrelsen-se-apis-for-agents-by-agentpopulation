@@ -1,0 +1,32 @@
+{
+ "repo": "4900-ext-geodata-lokala-visning-lansstyrelsen-se-apis-for-agents-by-agentpopulation",
+ "title": "ext-geodata-lokala-visning.lansstyrelsen.se API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 4941,
+ "unique_urls": 4941,
+ "services": 1,
+ "formats": {
+  "json": 4941
+ },
+ "categories": {
+  "Government & Open Data": 4941
+ },
+ "tested_range": {
+  "min": "2026-12-17",
+  "max": "2026-12-25"
+ },
+ "selection_rule": "rows of one service, `ext-geodata-lokala-visning.lansstyrelsen.se` (https://ext-geodata-lokala-visning.lansstyrelsen.se); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/ext_geodata_lokala_visning_lansstyrelsen_se_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 4941
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
